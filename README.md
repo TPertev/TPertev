@@ -98,7 +98,6 @@ Need a website, a mobile app or an automation for your business? Let's talk.
 
 <p>
   <a href="https://www.linkedin.com/in/talha-semih-pertev-979872268"><img src="https://img.shields.io/badge/LinkedIn-Talha_Semih_Pertev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mypromter.com"><img src="https://img.shields.io/badge/My_Prompter-mypromter.com-7c5cff?style=for-the-badge" alt="My Prompter" /></a>
   <a href="https://vwork.com.tr"><img src="https://img.shields.io/badge/VWork-vwork.com.tr-111827?style=for-the-badge" alt="VWork" /></a>
 </p>
 
