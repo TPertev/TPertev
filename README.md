@@ -51,21 +51,9 @@ An iOS app that lets users record dreams by voice or text, get an AI interpretat
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 Automated video pipeline</h3>
-      A CI pipeline that produces vertical history videos end to end: storyboard → assets → TTS → word-aligned captions → FFmpeg render → automatic QA report — all on <b>GitHub Actions</b>.<br/><br/>
-      <code>Python</code> <code>FFmpeg</code> <code>GitHub Actions</code> <code>Whisper</code>
-    </td>
-    <td width="50%" valign="top">
       <h3>🌡️ Data Logger</h3>
       Raspberry Pi based real-time temperature and flow measurement system with a desktop UI for live monitoring and recording.<br/><br/>
       <code>Python</code> <code>PyQt6</code> <code>Raspberry Pi</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💌 Davetiyem Online</h3>
-      Reusable premium digital wedding invitation platform: every couple gets their own page, managed from a password-protected studio panel.<br/><br/>
-      <code>Next.js</code> <code>TypeScript</code>
     </td>
     <td width="50%" valign="top">
       <h3>📊 AppPulse</h3>
