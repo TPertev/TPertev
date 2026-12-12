@@ -70,7 +70,6 @@ An iOS app that lets users record dreams by voice or text, get an AI interpretat
 |---|---|---|
 | [**VWork**](https://vwork.com.tr) | 360° creative agency site with admin panel | Next.js · Supabase |
 | [**Yapay Zeka Reklamlarınız**](https://yapayzekareklamlariniz.com) | AI-powered ad video service, site + admin panel | Next.js · MySQL · CI deploy |
-| [**My Prompter**](https://mypromter.com) | Motion-graphics ad video studio | Web |
 | [**Aydın Hoca**](https://www.aydinhoca.com) | Investor education platform & online store, custom theme | WordPress · WooCommerce · iyzico |
 | [**Hair Space Clinic**](https://hairspaceclinic.com) | Hair transplant clinic & pre-assessment site | Web |
 | [**İbrişim Butik**](https://www.ibrisimbutik.com) | Women's fashion boutique | E-commerce |
