@@ -16,7 +16,7 @@ Most of my work is shipped for real clients and real users, so the source code i
 - 🚀 Shipped an **AI-powered iOS app** (RuyAI) and a production **Windows desktop app** with auto-updates (MyDesk)
 - 🌐 Built and maintain **websites for agencies, clinics, educators and fashion brands**
 - ⚙️ Automate the boring parts — **GitHub Actions** pipelines that render videos, auto-deploy sites and run QA
-- 🔌 Hardware side too: a **Raspberry Pi data logger** for real-time temperature and flow measurement
+- 🛠️ Hardware side too: a **Raspberry Pi data logger** for real-time temperature and flow measurement
 
 ## 🧰 Tech stack
 
@@ -106,6 +106,12 @@ An iOS app that lets users record dreams by voice or text, get an AI interpretat
 
 ## 📫 Let's work together
 
-Need a website, a mobile app or an automation for your business? Open an issue on any of my repos or reach out through [**mypromter.com**](https://mypromter.com) / [**vwork.com.tr**](https://vwork.com.tr).
+Need a website, a mobile app or an automation for your business? Let's talk.
+
+<p>
+  <a href="https://www.linkedin.com/in/talha-semih-pertev-979872268"><img src="https://img.shields.io/badge/LinkedIn-Talha_Semih_Pertev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mypromter.com"><img src="https://img.shields.io/badge/My_Prompter-mypromter.com-7c5cff?style=for-the-badge" alt="My Prompter" /></a>
+  <a href="https://vwork.com.tr"><img src="https://img.shields.io/badge/VWork-vwork.com.tr-111827?style=for-the-badge" alt="VWork" /></a>
+</p>
 
 <p align="center"><sub>Thanks for stopping by ✨</sub></p>
